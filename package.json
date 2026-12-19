@@ -1,7 +1,11 @@
 {
-  "name": "@YukiHayakawa/design-tokens",
+  "name": "@griven-dev/design-tokens",
   "version": "1.4.0",
   "private": false,
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/griven-dev/design-tokens.git"
+  },
   "publishConfig": {
     "registry": "https://npm.pkg.github.com"
   },
